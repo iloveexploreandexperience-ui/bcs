@@ -1,63 +1,190 @@
-<!DOCTYPE html>
+[13-06-2026 23:16] Human001: <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ACS Hub | Premium B2B Asset Library</title>
+    <title>ACS Hub | Corporate Compliance & Automation Library</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%); }
+    </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased">
+<body class="bg-slate-50 text-slate-800 antialiased font-sans">
 
-    <!-- Premium Navbar -->
-    <nav class="bg-white border-b border-slate-200 sticky top-0 z-50">
+    <!-- 1. NAVIGATION BAR -->
+    <nav class="bg-white/80 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50 transition-all">
         <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-            <div class="font-bold text-xl tracking-tight text-emerald-700">ACS <span class="text-slate-500">Hub</span></div>
-            <div class="text-sm text-slate-500 font-medium">Secured by Paddle Enterprise</div>
+            <div class="font-black text-2xl tracking-tight text-indigo-600">ACS <span class="text-slate-400 font-normal">Hub</span></div>
+            <div class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+                <a href="#features" class="hover:text-indigo-600 transition">Core Features</a>
+                <a href="#faq" class="hover:text-indigo-600 transition">FAQ</a>
+                <a href="#legal" class="hover:text-indigo-600 transition">Legal & Contact</a>
+                <a href="#pricing" class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg transition shadow-md shadow-indigo-600/10">Access Library</a>
+            </div>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <header class="max-w-4xl mx-auto text-center py-20 px-6">
-        <span class="bg-emerald-100 text-emerald-800 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider">Enterprise Grade Tools</span>
-        <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 mt-4 tracking-tight">EU Green Taxonomy & Compliance Toolkits</h1>
-        <p class="text-lg text-slate-600 mt-6 max-w-2xl mx-auto">Automated Excel models and fully-vetted Word legal frameworks engineered to save enterprise compliance teams hundreds of operational hours.</p>
+    <!-- 2. ENTERPRISE HERO HEADER -->
+    <header class="gradient-bg text-white py-24 md:py-32 px-6 border-b border-slate-800 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(99,102,241,0.15),transparent_50%)]"></div>
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <span class="bg-indigo-500/10 text-indigo-300 border border-indigo-500/20 text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-widest">Institutional Asset Library</span>
+            <h1 class="text-4xl md:text-6xl font-black mt-6 tracking-tight leading-tight">
+                EU Green Taxonomy & <br><span class="bg-gradient-to-r from-indigo-400 to-cyan-400 bg-clip-text text-transparent">Compliance Toolkits</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-300 mt-6 max-w-2xl mx-auto leading-relaxed">
+                Automated heavy-duty Excel models and thoroughly vetted corporate frameworks engineered to save enterprise compliance teams hundreds of high-ticket operational hours.
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#pricing" class="w-full sm:w-auto px-8 py-4 bg-indigo-600 hover:bg-indigo-500 text-white font-bold rounded-xl transition duration-200 shadow-xl shadow-indigo-600/20 text-center">
+                    Browse €1,000 Toolkit
+                </a>
+                <a href="#features" class="w-full sm:w-auto px-8 py-4 bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold rounded-xl transition border border-slate-700 text-center">
+                    Explore Architecture
+                </a>
+            </div>
+        </div>
     </header>
 
-    <!-- Value Matrix (Feature Grid) -->
-    <section class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8 pb-16">
-        <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
-            <div class="w-10 h-10 bg-emerald-100 text-emerald-700 rounded-lg flex items-center justify-center font-bold mb-4">📊</div>
-            <h3 class="font-bold text-lg text-slate-900">Automated VBA Logic</h3>
-            <p class="text-slate-600 text-sm mt-2">Internal automated scripting structures calculations locally. No corporate data ever leaves your local machine instance.</p>
+    <!-- 3. VALUE PROPOSITION MATRIX -->
+    <section id="features" class="max-w-6xl mx-auto px-6 py-20">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">Built to Last Through Strict B2B IT Filters</h2>
+            <p class="text-slate-500 mt-2">Every asset is designed to function cleanly within global internal networks without external dependencies.</p>
         </div>
-        <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
-            <div class="w-10 h-10 bg-emerald-100 text-emerald-700 rounded-lg flex items-center justify-center font-bold mb-4">⚖️</div>
-            <h3 class="font-bold text-lg text-slate-900">Legal Alignment</h3>
-            <p class="text-slate-600 text-sm mt-2">Word clauses carefully vetted for active EU regulatory updates, ready for corporate legal sign-off.</p>
-        </div>
-        <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
-            <div class="w-10 h-10 bg-emerald-100 text-emerald-700 rounded-lg flex items-center justify-center font-bold mb-4">🔒</div>
-            <h3 class="font-bold text-lg text-slate-900">Secure Distribution</h3>
-            <p class="text-slate-600 text-sm mt-2">Instant execution delivery with single-use download tracking tokens to protect your corporate licensing access.</p>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition">
+                <div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-xl flex items-center justify-center text-xl font-bold mb-6">📊</div>
+[13-06-2026 23:16] Human001: <h3 class="font-bold text-xl text-slate-900">Automated Financial Logic</h3>
+                <p class="text-slate-600 text-sm mt-3 leading-relaxed">Internal automated scripting structures complex cross-calculations locally. No corporate data ever leaves your internal offline desktop system.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition">
+                <div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-xl flex items-center justify-center text-xl font-bold mb-6">⚖️</div>
+                <h3 class="font-bold text-xl text-slate-900">Regulatory Vetting</h3>
+                <p class="text-slate-600 text-sm mt-3 leading-relaxed">Legal and governance frameworks mapped out directly for active EU disclosure guidelines, formatted ready for instant corporate counsel sign-off.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition">
+                <div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-xl flex items-center justify-center text-xl font-bold mb-6">🔒</div>
+                <h3 class="font-bold text-xl text-slate-900">Secure Token Redirection</h3>
+                <p class="text-slate-600 text-sm mt-3 leading-relaxed">Instant execution pipeline using single-use tracking keys powered by Cloudflare's network to safely deliver files without broken transfers.</p>
+            </div>
         </div>
     </section>
 
-    <!-- Premium Pricing Card Component -->
-    <section class="bg-slate-900 text-white py-16 px-6">
-        <div class="max-w-md mx-auto bg-slate-800 rounded-2xl border border-slate-700 p-8 text-center shadow-xl">
-            <h3 class="text-xl font-bold uppercase tracking-wide text-emerald-400">Complete Taxonomy Suite</h3>
-            <p class="text-slate-400 text-sm mt-2">Full access to Excel Models + Word Framework sets</p>
-            <div class="my-6">
-                <span class="text-5xl font-black">€1,000</span>
-                <span class="text-slate-400 text-sm block mt-1">One-time payment • Lifetime corporate usage</span>
+    <!-- 4. STRUCTURED FAQ ACCORDION -->
+    <section id="faq" class="bg-slate-100 border-y border-slate-200 py-20 px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-14">
+                <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">Frequently Answered Parameters</h2>
             </div>
             
-            <!-- Target Landing Checkout Button Anchor -->
-            <a href="#" class="block w-full py-4 bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-center font-bold rounded-xl transition duration-200 shadow-lg shadow-emerald-500/20">Purchase Secure License</a>
-            
-            <p class="text-xs text-slate-400 mt-4">Instant delivery to corporate email. Invoices match valid EU VAT documentation automatically.</p>
+            <div class="space-y-4">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <h4 class="font-bold text-lg text-slate-900">How is the toolkit delivered securely?</h4>
+                    <p class="text-slate-600 text-sm mt-2">Upon successful Paddle validation, our pipeline issues a temporary single-use download token to your corporate email. This link remains valid for exactly 60 seconds once clicked to ensure access security.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <h4 class="font-bold text-lg text-slate-900">Can this be shared across different internal company branches?</h4>
+                    <p class="text-slate-600 text-sm mt-2">The standard operational license covers use within one unified corporate department branch. For multi-country enterprise networks, please contact corporate support parameters.</p>
+                </div>
+            </div>
         </div>
     </section>
+
+    <!-- 5. ARSHA-STYLE PREMIUM PRICING CARD COMPONENT -->
+    <section id="pricing" class="max-w-6xl mx-auto px-6 py-24 text-center">
+        <div class="max-w-xl mx-auto bg-slate-900 text-white rounded-3xl border border-slate-800 p-10 md:p-12 shadow-2xl relative overflow-hidden">
+            <div class="absolute top-0 right-0 bg-indigo-600 text-white text-xs font-bold my-4 mx-8 px-4 py-1 rounded-full uppercase tracking-widest">
+                Enterprise License
+            </div>
+            <h3 class="text-2xl font-black uppercase tracking-wide text-indigo-400 text-left">Complete Taxonomy Suite</h3>
+            <p class="text-slate-400 text-sm mt-2 text-left">Full operational bundle including automated calculation matrix sets + documentation frameworks</p>
+            
+            <div class="my-10 text-left border-y border-slate-800 py-6">
+                <span class="text-6xl font-black tracking-tight">€1,000</span>
+                <span class="text-slate-400 text-sm block mt-2">One-time corporate acquisition • Lifetime usage rights</span>
+            </div>
+[13-06-2026 23:16] Human001: <!-- Features checklist inside the card -->
+            <ul class="text-left space-y-4 text-slate-300 text-sm mb-10">
+                <li class="flex items-center"><span class="text-indigo-400 mr-3 font-bold">✓</span> Fully unlocked .xlsx macro files</li>
+                <li class="flex items-center"><span class="text-indigo-400 mr-3 font-bold">✓</span> Print-ready corporate legal documentation templates</li>
+                <li class="flex items-center"><span class="text-indigo-400 mr-3 font-bold">✓</span> Direct B2B VAT compliance invoice generation via Paddle</li>
+            </ul>
+            
+            <!-- Target Landing Checkout Button Anchor -->
+            <a href="#" class="block w-full py-4 bg-indigo-500 hover:bg-indigo-400 text-slate-950 text-center font-black rounded-xl transition duration-200 shadow-xl shadow-indigo-500/20 tracking-wide text-lg">
+                Purchase Secure License
+            </a>
+            
+            <p class="text-xs text-slate-500 mt-4">Transactions managed securely. Access link generated instantly upon verification node handshake.</p>
+        </div>
+    </section>
+
+    <!-- 6. NEW DETAILED LEGAL, CONTACT & IMPRINT SECTION -->
+    <section id="legal" class="bg-slate-900 text-slate-300 py-20 px-6 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12">
+            
+            <!-- Column 1: Corporate Imprint / Legal Identity -->
+            <div>
+                <h3 class="text-xl font-bold text-white mb-6 flex items-center">
+                    <span class="text-indigo-400 mr-2">⚖️</span> Legal Entity Identification (Imprint)
+                </h3>
+                <div class="space-y-3 text-sm text-slate-400">
+                    <p><strong class="text-slate-200">Parent Entity:</strong> BCS Ventures</p>
+                    <p><strong class="text-slate-200">Operating Division:</strong> ACS Hub (Advanced Core Solutions)</p>
+                    <p><strong class="text-slate-200">Corporate Structure:</strong> Sole Proprietorship Registered in India</p>
+                    <p><strong class="text-slate-200">Principal Operator:</strong> [Your Name / Owner Name]</p>
+                    <p><strong class="text-slate-200">Tax Identification:</strong> GSTIN: 33AAAAA0000A1Z5 <span class="text-xs text-indigo-400 font-semibold">(Demo Registry Field)</span></p>
+                    <p class="pt-3 border-t border-slate-800 text-xs text-slate-500">
+                        Our merchant of record is Paddle. Payments, tax routing, and EU compliance validations are finalized securely through standard encrypted global checkout pathways.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Column 2: B2B Support & Communication Channels -->
+            <div>
+                <h3 class="text-xl font-bold text-white mb-6 flex items-center">
+                    <span class="text-indigo-400 mr-2">✉️</span> Contact & Support Parameters
+                </h3>
+                <p class="text-slate-400 text-sm mb-6">
+                    Our technical desk monitors high-ticket B2B delivery routes closely. For corporate procurement verification or manual token setups:
+                </p>
+                <div class="space-y-4 text-sm">
+                    <div class="flex items-start">
+                        <span class="text-indigo-400 mr-3 mt-1">📬</span>
+                        <div>
+                            <p class="font-semibold text-slate-200">Corporate Email Helpdesk</p>
+                            <p class="text-slate-400 text-xs mt-0.5">Response Time: Under 30 minutes via Zoho Mobile Stack</p>
+                            <a href="mailto:contact@bcs-ventures.com" class="text-indigo-400 hover:underline">contact@bcs-ventures.com</a>
+[13-06-2026 23:16] Human001: </div>
+                    </div>
+                    <div class="flex items-start pt-3 border-t border-slate-800">
+                        <span class="text-indigo-400 mr-3 mt-1">📍</span>
+                        <div>
+                            <p class="font-semibold text-slate-200">Registered Hub Office</p>
+                            <p class="text-slate-400 text-xs">As matching active government tax certificate arrays:</p>
+                            <p class="text-slate-400 font-mono mt-1">BCS Ventures, Phase II, Tech Corridor Park, Chennai, TN, 600096, India</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 7. CORPORATE FOOTER -->
+    <footer class="bg-slate-950 text-slate-500 py-12 px-6 text-sm border-t border-slate-900/50">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+            <div>
+                <p class="font-bold text-slate-300">ACS Hub</p>
+                <p class="mt-1">An electronic services distribution brand of BCS Ventures.</p>
+            </div>
+            <div class="text-xs text-slate-600">
+                &copy; 2026 BCS Ventures. Registered Sole Proprietorship under Indian Tax Jurisdictions. All Rights Reserved. All data streams validated locally.
+            </div>
+        </div>
+    </footer>
 
 </body>
 </html>
